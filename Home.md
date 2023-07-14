@@ -20,5 +20,9 @@ We've also used purple and blue shades for Recommended Routes and Mandatory Repo
 
 Ideally simplify the shoreline components of zones to reduce point count so that we don't slow down the app too much in drawing them.
 
+**What is the difference between a zone and species popup?**
 
+Zone = what someone sees if they tap on the screen inside an active alert zone
+
+Species = what they see in addition to the current information if they tap into a sighting icon
 
